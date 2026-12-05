@@ -1,0 +1,129 @@
+/* Mobile and small-tablet refinements for SmartShield.
+   Load this stylesheet after Tailwind and the page's inline <style> block. */
+@media (max-width: 767px) {
+  html {
+    scroll-padding-top: 4.5rem;
+  }
+
+  body {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .sec {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  header.sec {
+    padding-top: 6rem;
+    padding-bottom: 2rem;
+  }
+
+  h1 {
+    font-size: clamp(2.75rem, 13vw, 4.5rem);
+    overflow-wrap: anywhere;
+  }
+
+  h2 {
+    font-size: clamp(1.75rem, 8vw, 2.5rem);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+
+  main.space-y-24 {
+    --tw-space-y-reverse: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  main.space-y-24 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 3.5rem;
+  }
+
+  .panel {
+    min-width: 0;
+  }
+
+  .panel.p-5,
+  .panel.p-4 {
+    padding: 1rem;
+  }
+
+  svg {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .tgb {
+    min-height: 44px;
+    padding: 0.7rem 1rem;
+    white-space: normal;
+  }
+
+  input[type="range"] {
+    min-height: 44px;
+    touch-action: pan-y;
+  }
+
+  .grid {
+    min-width: 0;
+  }
+
+  .grid > * {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .mono {
+    overflow-wrap: anywhere;
+  }
+
+  #sim .relative.h-4 {
+    min-height: 1.25rem;
+  }
+
+  #sim .relative.h-4 > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0.15rem;
+    text-align: center;
+    line-height: 1.15;
+  }
+
+  footer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .sec {
+    padding-left: 0.875rem;
+    padding-right: 0.875rem;
+  }
+
+  .grid.grid-cols-2 {
+    gap: 0.65rem;
+  }
+
+  .grid.grid-cols-2 .mono.text-3xl {
+    font-size: 1.35rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
