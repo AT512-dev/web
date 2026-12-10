@@ -1,60 +1,44 @@
-<!DOCTYPE html>
-<html lang="ka"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SmartShield – ავტომატური კათოდური დაცვა</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;700&family[...]
-<script src="https://cdn.tailwindcss.com/3.4.17"></script>
-<style>
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{background:#FFFFFF;color:#252A30;font-family:'Noto Sans Georgian',system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
-.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-
-.rv{opacity:0;transform:translateY(28px);transition:all .8s ease}.rv.in{opacity:1;transform:none}
-.sec{max-width:1040px;margin:0 auto;padding:0 20px}
-.tag{font-family:ui-monospace,monospace;color:#E2693A;font-size:13px;letter-spacing:.15em}
-h2{font-size:clamp(28px,5vw,42px);font-weight:700;margin:6px 0 14px}
-.pulse{animation:p 1.8s infinite}@keyframes p{0%,100%{opacity:1}50%{opacity:.3}}
-.flow{stroke-dasharray:6 6;animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-12}}
-input[type=range]{accent-color:#E2693A;width:100}
-/* bridge & cross-section state */
-.rust{opacity:0;transition:opacity 2s}
-body[data-cp=off] .rust{opacity:1}
-.shield,.cpOnly{opacity:0;transition:opacity .8s}
-body[data-cp=on] .shield,body[data-cp=on] .cpOnly{opacity:1}
-.shield{animation:sh 2.4s ease-in-out infinite}@keyframes sh{0%,100%{stroke-opacity:.9}50%{stroke-opacity:.2}}
-.ion{animation:drift 5s linear infinite;animation-delay:var(--d)}
-@keyframes drift{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(var(--y,150px));opacity:.2}}
-body[data-cp=on] .ion{animation-name:repel}
-@keyframes repel{0%{transform:translateY(60px);opacity:0}15%{opacity:1}100%{transform:translateY(-40px);opacity:0}}
-.car{animation:drive 9s linear infinite}@keyframes drive{from{transform:translateX(-60px)}to{transform:translateX(860px)}}
-.step{transition:all .5s;opacity:.45}.step.on{opacity:1;border-color:#E2693A;box-shadow:0 0 24px transparent;transform:translateY(-4px)}
-nav a{opacity:.7}nav a:hover{opacity:1;color:#E2693A}
-
-.leave{animation:lv 3.6s ease-in infinite;animation-delay:var(--d)}@keyframes lv{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-95px);opacity:0}}
-body[data-cp=on] .leave{display:none}
-.eOff{transition:opacity .6s}body[data-cp=on] .eOff{opacity:0}
-.cin{animation:ci 4s ease-in infinite;animation-delay:var(--d)}@keyframes ci{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(95px);opacity:1}}
-.cout{animation:co 4s ease-out infinite;animation-delay:var(--d)}@keyframes co{0%{transform:translateY(95px);opacity:1}100%{transform:translateY(-10px);opacity:0}}
-.fel{animation:fl 5s ease-in infinite}@keyframes fl{0%{transform:translateY(0)}35%{transform:translateY(0)}85%{transform:translateY(-100px);opacity:1}100%{transform:translateY(-110px);opacity:0}}
-.fel circle{animation:fc 5s infinite}@keyframes fc{0%{fill:#a39b90}35%,100%{fill:#E2693A}}
-.o2{animation:o2 5s ease-in infinite;animation-delay:var(--d)}@keyframes o2{0%{transform:translateY(0);opacity:0}10%{opacity:1}55%{transform:translateY(100px);opacity:1}58%,100%{transform:translateY(-40px);opacity:0}}
-.oh{animation:oh 5s ease-out infinite;animation-delay:var(--d);opacity:0}@keyframes oh{0%,55%{opacity:0;transform:translateY(0)}62%{opacity:1}100%{opacity:0;transform:translateY(-25px)}}
-
-:root{--bg:#FFFFFF;--surf:#F5F5F2;--ink:#252A30;--mut:#6B7280;--line:#D9DDD8;--acc:#E2693A;--d1:#7FA3BF;--d2:#D8B45A;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:40px;--s7:64px;--s8:104px}
-body{background:var(--bg);color:var(--ink);font-family:'Noto Sans Georgian',system-ui,sans-serif;font-size:17px;line-height:1.6;background-image:none}
-h1,h2,h3{font-family:'Noto Serif Georgian',Georgia,serif}
-h1{font-size:clamp(44px,9vw,104px);font-weight:800;letter-spacing:-.03em;line-height:1}
-h2{font-size:clamp(30px,4.5vw,52px);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:var(--s3) 0 var(--s5)}
-.tag{font-family:'Noto Sans Georgian',sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);display:block;border-top:1px solid var(--line);padding-top:var(--s3)}
-.mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
-.glass{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0}
-.glass:not(.panel){padding-left:0;padding-right:0}
-.panel{background:var(--surf);border:1px solid var(--line);border-radius:2px}
-.nav{background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
-.pulse,.shield{animation:none}.shield{stroke-dasharray:7 5}
-.step{opacity:.5}.step.on{opacity:1;border-top-color:var(--acc);box-shadow:none;transform:none}
-.t-acc{color:var(--acc)}.t-ink{color:var(--ink)}.t-ink2{color:#111827}.t-soft{color:#4B5563}.t-mut{color:var(--mut)}.t-bg{color:var(--bg)}
-.b-acc{background:var(--acc)}.b-ink{background:var(--ink)}.b-mut{background:#AEB6AE}.b-surf{background:var(--surf)}
-.tgb{padding:10px 20px;font-weight:700;border-radius:2px}
-a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-</style></head>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartShield</title>
+</head>
+<body>
+  <p>Loading SmartShield…</p>
+  <script>
+    (async () => {
+      const source = 'https://raw.githubusercontent.com/AT512-dev/web/5f918df4555baf573fedd2560e274fb159c2dd70/index.html';
+      const lightTheme = `<style>
+        :root { color-scheme: light; --bg: #fff; --surf: #f5f5f2; --ink: #252a30; --mut: #6b7280; --line: #d9ddd8; }
+        body { background: var(--bg) !important; color: var(--ink) !important; }
+        .t-ink { color: var(--ink) !important; }
+        .t-ink2 { color: #111827 !important; }
+        .t-soft { color: #4b5563 !important; }
+        .t-mut { color: var(--mut) !important; }
+        .t-bg { color: #fff !important; }
+        .b-ink { background: var(--ink) !important; }
+        .b-mut { background: #aeb6ae !important; }
+        .panel { background: var(--surf) !important; }
+        .nav { background: var(--bg) !important; }
+        svg rect[fill="#131210"], svg rect[fill="#2A2622"] { fill: #f5f5f2 !important; }
+        #sky stop:first-child { stop-color: #fff !important; }
+        #sky stop:last-child { stop-color: #f5f5f2 !important; }
+      </style>`;
+      try {
+        const response = await fetch(source);
+        if (!response.ok) throw new Error(`Could not load original page (${response.status})`);
+        const html = await response.text();
+        const restored = html.replace('</style></head>', `</style>${lightTheme}</head>`);
+        document.open();
+        document.write(restored);
+        document.close();
+      } catch (error) {
+        document.body.innerHTML = '<p>SmartShield could not be loaded. Please try again shortly.</p>';
+        console.error(error);
+      }
+    })();
+  </script>
+</body>
+</html>
