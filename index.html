@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="ka"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SmartShield – ავტომატური კათოდური დაცვა</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;700&family=Noto+Serif+Georgian:wght@800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%23E2693A%27 stroke-width=%272%27%3E%3Cpath d=%27M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z%27/%3E%3C/svg%3E">
+<title>SmartShield – ავტომატური კათოდური დაცვა</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;700&family[...]
 <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 <style>
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{background:#131210;color:#EDE8DD;font-family:'Noto Sans Georgian',system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
+body{background:#FFFFFF;color:#252A30;font-family:'Noto Sans Georgian',system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 
 .rv{opacity:0;transform:translateY(28px);transition:all .8s ease}.rv.in{opacity:1;transform:none}
@@ -15,7 +15,7 @@ body{background:#131210;color:#EDE8DD;font-family:'Noto Sans Georgian',system-ui
 h2{font-size:clamp(28px,5vw,42px);font-weight:700;margin:6px 0 14px}
 .pulse{animation:p 1.8s infinite}@keyframes p{0%,100%{opacity:1}50%{opacity:.3}}
 .flow{stroke-dasharray:6 6;animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-12}}
-input[type=range]{accent-color:#E2693A;width:100%}
+input[type=range]{accent-color:#E2693A;width:100}
 /* bridge & cross-section state */
 .rust{opacity:0;transition:opacity 2s}
 body[data-cp=off] .rust{opacity:1}
@@ -37,10 +37,10 @@ body[data-cp=on] .leave{display:none}
 .cout{animation:co 4s ease-out infinite;animation-delay:var(--d)}@keyframes co{0%{transform:translateY(95px);opacity:1}100%{transform:translateY(-10px);opacity:0}}
 .fel{animation:fl 5s ease-in infinite}@keyframes fl{0%{transform:translateY(0)}35%{transform:translateY(0)}85%{transform:translateY(-100px);opacity:1}100%{transform:translateY(-110px);opacity:0}}
 .fel circle{animation:fc 5s infinite}@keyframes fc{0%{fill:#a39b90}35%,100%{fill:#E2693A}}
-.o2{animation:o2 5s ease-in infinite;animation-delay:var(--d)}@keyframes o2{0%{transform:translateY(0);opacity:0}10%{opacity:1}55%{transform:translateY(100px);opacity:1}58%,100%{transform:translateY(100px);opacity:0}}
+.o2{animation:o2 5s ease-in infinite;animation-delay:var(--d)}@keyframes o2{0%{transform:translateY(0);opacity:0}10%{opacity:1}55%{transform:translateY(100px);opacity:1}58%,100%{transform:translateY(-40px);opacity:0}}
 .oh{animation:oh 5s ease-out infinite;animation-delay:var(--d);opacity:0}@keyframes oh{0%,55%{opacity:0;transform:translateY(0)}62%{opacity:1}100%{opacity:0;transform:translateY(-25px)}}
 
-:root{--bg:#131210;--surf:#1C1A17;--ink:#EDE8DD;--mut:#9A9387;--line:#34302A;--acc:#E2693A;--d1:#7FA3BF;--d2:#D8B45A;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:40px;--s7:64px;--s8:104px}
+:root{--bg:#FFFFFF;--surf:#F5F5F2;--ink:#252A30;--mut:#6B7280;--line:#D9DDD8;--acc:#E2693A;--d1:#7FA3BF;--d2:#D8B45A;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:40px;--s7:64px;--s8:104px}
 body{background:var(--bg);color:var(--ink);font-family:'Noto Sans Georgian',system-ui,sans-serif;font-size:17px;line-height:1.6;background-image:none}
 h1,h2,h3{font-family:'Noto Serif Georgian',Georgia,serif}
 h1{font-size:clamp(44px,9vw,104px);font-weight:800;letter-spacing:-.03em;line-height:1}
@@ -53,175 +53,8 @@ h2{font-size:clamp(30px,4.5vw,52px);font-weight:800;letter-spacing:-.02em;line-h
 .nav{background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
 .pulse,.shield{animation:none}.shield{stroke-dasharray:7 5}
 .step{opacity:.5}.step.on{opacity:1;border-top-color:var(--acc);box-shadow:none;transform:none}
-.t-acc{color:var(--acc)}.t-ink{color:var(--ink)}.t-ink2{color:#fff}.t-soft{color:#C9C2B4}.t-mut{color:var(--mut)}.t-bg{color:var(--bg)}
-.b-acc{background:var(--acc)}.b-ink{background:var(--ink)}.b-mut{background:#5A554C}.b-surf{background:var(--surf)}
+.t-acc{color:var(--acc)}.t-ink{color:var(--ink)}.t-ink2{color:#111827}.t-soft{color:#4B5563}.t-mut{color:var(--mut)}.t-bg{color:var(--bg)}
+.b-acc{background:var(--acc)}.b-ink{background:var(--ink)}.b-mut{background:#AEB6AE}.b-surf{background:var(--surf)}
 .tgb{padding:10px 20px;font-weight:700;border-radius:2px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 </style></head>
-<body data-cp="on">
-<nav class="nav fixed top-0 inset-x-0 z-50 text-xs">
- <div class="sec flex items-center justify-between h-12"><b class="t-acc tracking-widest">SMARTSHIELD</b>
- <div class="hidden md:flex gap-4"><a href="#problem">01 პრობლემა</a><a href="#local">ქუთაისი</a><a href="#close">02 ახლო ხედი</a><a href="#process">03 პროცესი</a><a href="#arch">04 არქიტექტურა</a><a href="#sim">05 სიმულატორი</a><a href="#proof">წყაროები</a><a href="#plan">06 გეგმა</a><a href="#team">07 გუნდი</a></div>
- <span id="navst" class="t-ink"><span class="inline-block w-2 h-2 rounded-full b-ink mr-1 pulse"></span>იცავს</span></div></nav>
-
-<header class="pt-28 pb-10 px-5 sec">
- <p class="tag">საბოლოო კურსის საინჟინრო პროექტი</p>
- <h1 class="mt-3">SmartShield</h1>
- <p class="mt-4 text-lg md:text-2xl t-soft max-w-2xl">ბეტონში ჩამალული არმატურის კოროზიის შემცირება დენის ავტომატური რეგულირებით</p>
- <p class="mt-3 t-mut max-w-2xl">ბეტონში დამალული არმატურის კოროზია ხიდებს შიგნიდან ასუსტებს. SmartShield ზომავს პირობებს და ავტომატურად არეგულირებს მცირე დამცავ დენს, რათა ფოლადი დაცული დარჩეს.</p>
- <div class="mt-8"><div class="panel p-3 md:p-5">
-  <svg viewBox="0 0 800 260" class="w-full" role="img" aria-label="ანიმირებული ხიდი">
-   <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#131210"/><stop offset="1" stop-color="#1C1A17"/></linearGradient></defs>
-   <rect width="800" height="260" fill="url(#sky)" rx="10"/>
-   <path d="M0 232 Q200 215 400 232 T800 232 V260 H0Z" fill="#232A2E" opacity=".7"/>
-   <rect x="0" y="120" width="800" height="12" fill="#5A554C"/>
-   <g stroke="#a39b90" stroke-width="1.2" opacity=".8"><path d="M200 40L40 120M200 40L120 120M200 40L280 120M200 40L360 120"/><path d="M600 40L440 120M600 40L520 120M600 40L680 120M600 40L760 120"/></g>
-   <rect x="192" y="36" width="16" height="96" fill="#4A453D"/><rect x="592" y="36" width="16" height="96" fill="#4A453D"/>
-   <g class="car"><rect x="0" y="108" width="34" height="12" rx="4" fill="#E2693A"/><circle cx="8" cy="121" r="3" fill="#131210"/><circle cx="26" cy="121" r="3" fill="#131210"/></g>
-   <rect x="380" y="132" width="40" height="100" fill="#4A453D"/>
-   <g stroke="#9C4A24" stroke-width="3"><line x1="388" y1="136" x2="388" y2="228"/><line x1="412" y1="136" x2="412" y2="228"/></g>
-   <g class="rust" fill="#B5441C"><circle cx="388" cy="170" r="6"/><circle cx="412" cy="196" r="7"/><circle cx="388" cy="214" r="5"/><circle cx="412" cy="150" r="4"/></g>
-   <rect class="shield" x="372" y="128" width="56" height="108" rx="10" fill="none" stroke="#EDE8DD" stroke-width="3"/>
-   <text x="400" y="252" text-anchor="middle" fill="#a39b90" font-size="11">ხიდის ბურჯი · შიგნით არმატურა</text>
-  </svg>
-  <div class="flex flex-wrap items-center justify-center gap-3 mt-3">
-   <button class="tgb px-5 py-2 b-acc t-bg font-semibold">დაცვის გამორთვა</button>
-   <span class="cap mono text-sm t-ink">დაცვა ჩართულია: არმატურა კათოდურად პოლარიზებულია, ჟანგი არ წარმოიქმნება.</span></div>
- </div></div>
-</header>
-
-<main class="space-y-24 pb-20">
-<section id="problem" class="sec rv"><p class="tag">01 / პრობლემა</p><h2>ბეტონში დამალული კრიზისი</h2>
-<p class="t-soft max-w-3xl">ბეტონი ბუნებრივად ტუტეა (pH დაახლოებით 12.5) და ფოლადზე თხელ დამცავ ფენას ქმნის. გზის მარილი, ზღვის წყალი და ტენი ქლორიდის იონებს მოაქვს, რომლებიც ამ ფენას ანადგურებს.</p>
-<div class="grid md:grid-cols-4 gap-4 mt-8 text-sm">
- <div class="glass p-4"><b class="t-acc">01 შეღწევა</b><p class="t-soft mt-2">ქლორიდები და ტენი ბეტონის ფორებში გადაადგილდება.</p></div>
- <div class="glass p-4"><b class="t-acc">02 პასივაციის დაკარგვა</b><p class="t-soft mt-2">ფოლადის ზედაპირზე დამცავი ფენა ირღვევა.</p></div>
- <div class="glass p-4"><b class="t-acc">03 ჟანგის გაფართოება</b><p class="t-soft mt-2">ჟანგი ფოლადზე რამდენჯერმე მეტ მოცულობას იკავებს და ბეტონს ბზარავს.</p></div>
- <div class="glass p-4"><b class="t-acc">04 კვეთის დანაკარგი</b><p class="t-soft mt-2">ნაკლები ფოლადი ნიშნავს ნაკლებ სიმტკიცეს; რღვევა გაფრთხილების გარეშე შეიძლება მოხდეს.</p></div></div></section>
-
-<section id="local" class="sec rv"><p class="tag">ჩვენი ქალაქი</p><h2>ქუთაისის ხიდები</h2>
-<p class="t-soft max-w-3xl">ეს საკითხი შორს არ არის: ქუთაისის ხიდებიც ტენის, ტემპერატურის ცვლილებისა და ხანგრძლივი ექსპლუატაციის გავლენის ქვეშაა. აქ ჩვენი ქალაქის ხიდების ფოტოებია, რომლებსაც SmartShield-ის მსგავსი სისტემა დაიცავდა.</p>
-<div id="ph" class="grid md:grid-cols-2 gap-5 mt-6"></div></section>
-
-<section id="close" class="sec rv"><p class="tag">02 / ახლო ხედი</p><h2>რკინის ნაჭერი მიკროსკოპში</h2>
-<p class="t-soft max-w-3xl">ორივე ანიმაცია ერთსა და იმავე რკინის ზედაპირს აჩვენებს: ზევით ბეტონია, ქვევით ფოლადის ატომები. მარცხნივ დაცვა არ არის, მარჯვნივ SmartShield მუშაობს. ქვემოთ დაწერილია, რას უყურებთ.</p>
-<div class="grid md:grid-cols-2 gap-5 mt-6">
- <div class="panel p-3"><h3 class="font-bold t-acc mb-2">დაცვის გარეშე: რკინა იშლება</h3><svg id="pOff" viewBox="0 0 320 300" class="w-full" role="img" aria-label="დაცვის გარეშე"></svg>
-  <ol class="text-sm t-soft mt-2 space-y-1 list-decimal pl-5"><li>ქლორიდი (<b style="color:#7FA3BF">Cl⁻</b>) ზედაპირს აღწევს და დამცავ ფენას არღვევს.</li><li>რკინის ატომი ორ ელექტრონს (2e⁻) კარგავს.</li><li>ატომი <b style="color:#E2693A">Fe²⁺</b> იონად ბეტონში გადადის: ფოლადი იკლებს.</li><li>Fe²⁺ ჟანგად იქცევა, ფართოვდება და ბეტონს ბზარავს.</li></ol></div>
- <div class="panel p-3"><h3 class="font-bold t-ink mb-2">SmartShield-ით: რკინა დაცულია</h3><svg id="pOn" viewBox="0 0 320 300" class="w-full" role="img" aria-label="SmartShield-ით"></svg>
-  <ol class="text-sm t-soft mt-2 space-y-1 list-decimal pl-5"><li>SmartShield ლითონს ელექტრონებს (<b style="color:#D8B45A">e⁻</b>) აწვდის და ზედაპირზე e⁻ ფენა იქმნება.</li><li>ატომები ადგილზე რჩებიან, რადგან ელექტრონების დაკარგვა აღარ ხდება.</li><li>უარყოფითი <b style="color:#7FA3BF">Cl⁻</b> ელექტრული ველით განიდევნება.</li><li><b style="color:#C9C2B4">O₂</b> ზედაპირზე ელექტრონებს იღებს და <b style="color:#EDE8DD">OH⁻</b> ხდება, რაც ტუტე გარემოს აღადგენს.</li></ol></div></div>
-<div class="grid md:grid-cols-3 gap-4 mt-6 mono text-sm">
- <div class="glass p-4"><p class="t-mut">კოროზია (რასაც ვაჩერებთ)</p><p class="text-lg t-ink2">Fe → Fe²⁺ + 2e⁻</p></div>
- <div class="glass p-4"><p class="t-mut">დამცავი კათოდური რეაქცია</p><p class="text-lg t-ink2">O₂ + 2H₂O + 4e⁻ → 4OH⁻</p></div>
- <div class="glass p-4"><p class="t-mut">არენიუსის მასშტაბირება</p><p class="t-ink2">i(T) = i₀·exp[(Eₐ/R)(1/T₀ − 1/T)]</p><p class="font-sans t-mut mt-1">სიცხეში კოროზია უფრო სწრაფია, ამიტომ დენი 10–50 mA/m² ფარგლებში იზრდება.</p></div></div>
-<div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6 text-center">
- <div class="glass p-4"><p class="mono text-3xl t-acc"><span data-c="50">0</span></p><p class="text-xs t-mut">მაქს. mA/m²</p></div>
- <div class="glass p-4"><p class="mono text-3xl t-acc"><span data-c="10">0</span></p><p class="text-xs t-mut">მინ. mA/m²</p></div>
- <div class="glass p-4"><p class="mono text-3xl t-ink">−1.10 V</p><p class="text-xs t-mut">პოტენციალის მკაცრი ზღვარი</p></div>
- <div class="glass p-4"><p class="mono text-3xl t-ink"><span data-c="24">0</span>/7</p><p class="text-xs t-mut">ავტომატური მუშაობა</p></div></div></section>
-
-<section id="process" class="sec rv"><p class="tag">03 / პროცესი</p><h2>მართვის ციკლი ეტაპობრივად</h2>
-<p class="t-soft max-w-3xl">ყოველ ციკლზე კონტროლერი ზომავს, წყვეტს, მართავს და ამოწმებს. გამოკვეთილი ბარათი აჩვენებს ციკლის მიმდინარე ეტაპს.</p>
-<div class="grid md:grid-cols-4 gap-4 mt-8">
- <div class="step glass p-5"><p class="mono t-acc text-2xl">01</p><b>გაზომვა</b><p class="text-sm t-soft mt-2">იკითხება ტემპერატურა, ტენიანობა და არმატურის პოტენციალი.</p></div>
- <div class="step glass p-5"><p class="mono t-acc text-2xl">02</p><b>გადაწყვეტა</b><p class="text-sm t-soft mt-2">პროგრამა არენიუსის მოდელით ითვლის საჭირო დენს.</p></div>
- <div class="step glass p-5"><p class="mono t-acc text-2xl">03</p><b>მართვა</b><p class="text-sm t-soft mt-2">რეგულირებული საფეხური დენს არმატურას აწვდის.</p></div>
- <div class="step glass p-5"><p class="mono t-acc text-2xl">04</p><b>შემოწმება</b><p class="text-sm t-soft mt-2">პოტენციალი უსაფრთხო ზღვრებს შეედრება; საჭიროებისას გამოსავალი მცირდება ან ითიშება.</p></div></div></section>
-
-<section id="arch" class="sec rv"><p class="tag">04 / არქიტექტურა და უსაფრთხოება</p><h2>მართვის ბლოკი</h2>
-<div class="panel p-4"><svg viewBox="0 0 700 170" class="w-full" role="img" aria-label="სისტემის სქემა">
-<g fill="#131210" stroke="#E2693A" stroke-width="1.5"><rect x="10" y="60" width="110" height="50" rx="8"/><rect x="170" y="60" width="130" height="50" rx="8"/><rect x="350" y="60" width="130" height="50" rx="8"/><rect x="530" y="60" width="160" height="50" rx="8"/></g>
-<g fill="#EDE8DD" font-size="12" text-anchor="middle"><text x="65" y="90">ტემპ./ტენიანობა</text><text x="235" y="90">ESP32 / Arduino</text><text x="415" y="90">დენის დრაივერი</text><text x="610" y="90">არმატურა (კათოდი)</text></g>
-<g stroke="#EDE8DD" stroke-width="2" fill="none"><path class="flow" d="M120 85H170"/><path class="flow" d="M300 85H350"/><path class="flow" d="M480 85H530"/></g>
-<path d="M610 110V145H235V110" stroke="#E2693A" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/>
-<text x="420" y="162" fill="#E2693A" font-size="12" text-anchor="middle">პოტენციალის უკუკავშირი (საორიენტაციო ელექტროდი)</text>
-<g fill="#EDE8DD" class="pulse"><circle cx="145" cy="85" r="6"/><circle cx="325" cy="85" r="6"/><circle cx="505" cy="85" r="6"/></g></svg></div>
-<div class="glass p-5 mt-4" style="border-top-color:var(--acc)"><h3 class="font-semibold t-acc">წყალბადის მტვრევადობის თავიდან აცილება</h3>
-<p class="text-sm mt-2 t-soft">ჭარბი დაცვისას ხდება 2H₂O + 2e⁻ → H₂↑. ატომური წყალბადი ფოლადში შეიძლება შეაღწიოს და მტვრევადი გახადოს, განსაკუთრებით მაღალი სიმტკიცის ფოლადში. SmartShield რისკს ამცირებს რეგულირებული დენის საფეხურით (მაგ. LM317), დენისა და პოტენციალის პროგრამული ზღვრებით და გამორთვით უკუკავშირის დაკარგვისას.</p></div></section>
-
-<section id="sim" class="sec rv"><p class="tag">05 / სიმულატორი</p><h2>უყურეთ, როგორ ადაპტირდება კონტროლერი</h2>
-<div class="panel p-5 grid md:grid-cols-2 gap-8">
-<div class="space-y-5">
-<div><label class="mono text-sm">ტემპერატურა: <b id="tv" class="t-acc">25</b> °C</label><input id="t" type="range" min="0" max="50" value="25"></div>
-<div><label class="mono text-sm">ტენიანობა: <b id="hv" class="t-acc">65</b> %</label><input id="h" type="range" min="30" max="100" value="65"></div>
-<svg viewBox="0 0 300 130" class="w-full" role="img" aria-label="დენი ტემპერატურის მიხედვით"><rect width="300" height="130" fill="#131210" rx="8"/>
-<text x="6" y="14" fill="#a39b90" font-size="10">დენი (mA/m²) და ტემპერატურა 0–50 °C</text>
-<line x1="20" y1="110" x2="290" y2="110" stroke="#5A554C"/><polyline id="curve" fill="none" stroke="#EDE8DD" stroke-width="2"/><circle id="dot" r="5" fill="#E2693A"/></svg>
-<p class="text-xs t-mut">საილუსტრაციო მოდელი (Eₐ ≈ 40 კჯ/მოლი), არა კალიბრირებული ლაბორატორიული მონაცემები.</p></div>
-<div class="grid gap-3 mono">
-<div class="glass p-3"><p class="text-xs t-mut">დენის სიმკვრივე</p><p class="text-3xl t-ink"><span id="i">15.0</span> <span class="text-sm">mA/m²</span></p></div>
-<div class="glass p-3"><p class="text-xs t-mut">პოტენციალი (Ag/AgCl, სიმულაცია)</p><p class="text-3xl t-acc"><span id="e">-0.85</span> <span class="text-sm">V</span></p></div>
-<div class="glass p-3"><p class="text-xs t-mut mb-2">უსაფრთხო დიაპაზონი</p>
-<div class="relative h-4 rounded overflow-hidden flex text-[9px] t-bg font-bold"><div style="width:29%" class="b-mut text-center">დაბალი</div><div style="width:43%" class="b-ink text-center">დაცული</div><div style="width:28%" class="b-acc text-center">H₂ რისკი</div><div id="mk" class="absolute top-0 h-4 w-1 b-ink" style="left:35%"></div></div>
-<p id="s" class="text-lg t-ink mt-2">უსაფრთხო საზღვრებშია</p></div></div></div></section>
-
-<section id="proof" class="sec rv"><p class="tag">მტკიცებულებები</p><h2>კვლევები და სანდო წყაროები</h2>
-<p class="t-soft max-w-3xl">ქვემოთ მოცემულია, რა ამტკიცებს ჩვენი პროექტის ძირითად დებულებებს. ყველა ბარათზე წყაროს ბმული ჩანს.</p>
-<div class="grid md:grid-cols-2 gap-4 mt-6 text-sm">
-<div class="glass p-5"><b class="t-acc">კოროზიის ფასი</b><p class="t-soft mt-2">NACE IMPACT კვლევის (2016) შეფასებით, კოროზიის გლობალური ხარჯი დაახლოებით 2.5 ტრილიონი აშშ დოლარია წელიწადში, მსოფლიო მშპ-ის დაახლოებით 3.4%. აშშ-ში პირდაპირი ხარჯი 276 მილიარდი დოლარია (FHWA/NACE, 2002). ეს სიდიდის რიგის შეფასებებია და არა ზუსტი ციფრები.</p><a class="t-ink underline text-xs" target="_blank" rel="noopener" href="https://link.springer.com/article/10.1038/s41529-017-0005-2">npj Materials Degradation (Springer)</a></div>
-<div class="glass p-5"><b class="t-acc">ტემპერატურა და არენიუსი</b><p class="t-soft mt-2">Otsuki და თანაავტორები (2009) ადასტურებენ, რომ ქლორიდებით გამოწვეულ კოროზიაში ტემპერატურის ზრდასთან ერთად იზრდება როგორც ნივთიერებების დიფუზია, ისე არმატურის კოროზიის სიჩქარე, და ეს არენიუსის თეორიით აიხსნება. ზოგიერთი სხვა კვლევა განსხვავებულ ტენდენციას აჩვენებს მაღალ ტემპერატურაზე, ამიტომ მოდელი ტენიანობასთან ერთად უნდა დაზუსტდეს.</p><a class="t-ink underline text-xs" target="_blank" rel="noopener" href="https://www.jstage.jst.go.jp/article/jact/7/1/7_1_41/_article">Journal of Advanced Concrete Technology</a> · <a class="t-ink underline text-xs" target="_blank" rel="noopener" href="https://www.mdpi.com/2075-5309/12/4/407/html">Buildings (MDPI, 2022)</a></div>
-<div class="glass p-5"><b class="t-acc">დაცვის კრიტერიუმები (EN ISO 12696)</b><p class="t-soft mt-2">სტანდარტი იყენებს 100 მვ დეპოლარიზაციის კრიტერიუმს (გაზომვა გამორთვიდან 4-24 საათში). წყალბადის გამოყოფის თავიდან ასაცილებლად მყისიერი გამორთვის პოტენციალი ჩვეულებრივ არმატურაზე −1100 მვ-ზე უარესი არ უნდა იყოს (Ag/AgCl), ხოლო მაღალი სიმტკიცის წინასწარდაძაბულ ფოლადზე −900 მვ-ზე.</p><a class="t-ink underline text-xs" target="_blank" rel="noopener" href="https://salford-repository.worktribe.com/OutputFile/1492045">Salford University (სტანდარტის მიმოხილვა)</a></div>
-<div class="glass p-5"><b class="t-acc">რეალური სისტემა და დენის სიდიდე</b><p class="t-soft mt-2">ლიტერატურაში ტიპური დენები არის 1-2 mA/m² ახალ ნაგებობებზე და 5-20 mA/m² უკვე დაზიანებულზე. ერთ ინდუსტრიულ ობიექტზე დამონტაჟებულმა სისტემამ 100 მვ კრიტერიუმი დააკმაყოფილა, ხოლო საჭირო დენი დროთა განმავლობაში საპროექტო მნიშვნელობაზე 4-5-ჯერ დაბლა დაეცა (საპროექტო: 20 mA/m²).</p><a class="t-ink underline text-xs" target="_blank" rel="noopener" href="https://doaj.org/article/a141f2711d0347ec9939e2e381dbca4a">MATEC Web of Conferences (2022)</a></div>
-<div class="glass p-5"><b class="t-acc">წყალბადის მტვრევადობა</b><p class="t-soft mt-2">ვირჯინიის სატრანსპორტო კვლევითმა ცენტრმა (VTRC) შეისწავლა ზღვისპირა წინასწარდაძაბულ ხიდის ბურჯებზე კათოდური დაცვის დროს წყალბადის შეღწევა და მტვრევადობის ზღვარი. დასკვნა: დაცვის დონე ისე უნდა შეირჩეს, რომ წყალბადის კონცენტრაცია კრიტიკულ ზღვარს არ გადასცდეს. ეს ამართლებს ჩვენს დენისა და პოტენციალის ზღვრებს.</p><a class="t-ink underline text-xs" target="_blank" rel="noopener" href="https://vtrc.virginia.gov/reports/all-reports/98-r26">VTRC ანგარიში 98-R26</a></div>
-<div class="glass p-5" style="border-top-color:var(--acc)"><b class="t-acc">ჩვენი დიაპაზონი და გულწრფელი შენიშვნა</b><p class="t-soft mt-2">სიმულატორში გამოყენებული 10-50 mA/m² ჩვენი პროექტის სამუშაო დიაპაზონია და არა სტანდარტის მოთხოვნა. ლიტერატურაში ტიპური მნიშვნელობები უფრო დაბალია (5-20). საბოლოო მნიშვნელობები ექსპერიმენტით უნდა დადასტურდეს და დაცვის წარმატება 100 მვ კრიტერიუმით შემოწმდეს.</p></div></div></section>
-
-<section id="plan" class="sec rv"><p class="tag">06 / გეგმა</p><h2>პროტოტიპიდან ინფრასტრუქტურამდე</h2>
-<div class="grid md:grid-cols-4 gap-4">
- <div class="glass p-4"><b class="t-acc">ფაზა 1</b><p class="text-sm t-soft mt-2">ბენჩ პროტოტიპი და სენსორების კალიბრაცია საცდელ არმატურაზე.</p></div>
- <div class="glass p-4"><b class="t-acc">ფაზა 2</b><p class="text-sm t-soft mt-2">პოტენციალის ცვლილების დადასტურება დაუცველ საკონტროლო ნიმუშთან შედარებით.</p></div>
- <div class="glass p-4"><b class="t-acc">ფაზა 3</b><p class="text-sm t-soft mt-2">საველე პილოტი მცირე ნაგებობაზე უსადენო ტელემეტრიით.</p></div>
- <div class="glass p-4"><b class="t-acc">ფაზა 4</b><p class="text-sm t-soft mt-2">მზის ენერგია და მრავალზონიანი მართვა ხიდებისა და საძირკვლებისთვის.</p></div></div></section>
-
-<section id="team" class="sec rv"><p class="tag">07 / გუნდი</p><h2>SmartShield-ის უკან</h2>
-<p class="t-soft max-w-2xl">ჩვენი მიზანია ელექტროქიმიის თეორია პრაქტიკულ, ავტომატურ სისტემად ვაქციოთ, რომელიც ადამიანებისთვის მნიშვნელოვან ნაგებობებს იცავს.</p>
-<dl class="mt-6 max-w-lg" style="border-top:1px solid var(--line)"><div class="flex justify-between py-3" style="border-bottom:1px solid var(--line)"><dt>თქვენი სახელი</dt><dd class="t-mut">პროექტის ავტორი</dd></div><div class="flex justify-between py-3" style="border-bottom:1px solid var(--line)"><dt>მენტორის სახელი</dt><dd class="t-mut">მენტორი</dd></div></dl></section>
-</main>
-<footer class="text-center text-sm t-mut pb-10">SmartShield · ტელემეტრია სიმულირებულია დემონსტრაციისთვის</footer>
-<script>
-const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg';let cur={i:15,e:-.85};
-function mk(p,t,a,h){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(h)e.innerHTML=h;$(p).appendChild(e);return e}
-function panel(id,on){const g=h=>$(id).insertAdjacentHTML('beforeend',h);
- g('<rect width="320" height="300" fill="#2A2622" rx="8"/><rect x="0" y="170" width="320" height="130" fill="#4A453D"/><line x1="0" y1="170" x2="320" y2="170" stroke="#9C4A24" stroke-width="3"/><text x="8" y="16" fill="#C9C2B4" font-size="11">ბეტონი</text><text x="8" y="292" fill="#EDE8DD" font-size="11">რკინა (ფოლადი)</text>');
- for(let r=0;r<3;r++)for(let c=0;c<7;c++){if(!on&&r==0&&c==3)continue;g('<circle cx="'+(30+c*46)+'" cy="'+(194+r*34)+'" r="15" fill="#a39b90" stroke="#5A554C"/>')}
- if(!on){
-  g('<g class="fel"><circle cx="168" cy="194" r="15"/><text x="168" y="198" text-anchor="middle" font-size="10" font-weight="700" fill="#131210">Fe²⁺</text></g>');
-  [60,168,260].forEach((x,k)=>g('<g class="cin" style="--d:'+k*1.3+'s"><circle cx="'+x+'" cy="40" r="14" fill="#7FA3BF"/><text x="'+x+'" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#131210">Cl⁻</text></g>'));
-  g('<circle r="5" fill="#D8B45A"><animateMotion dur="3s" repeatCount="indefinite" path="M168 228H310"/></circle><circle r="5" fill="#D8B45A"><animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" path="M168 228H310"/></circle><text x="170" y="250" fill="#D8B45A" font-size="10">2e⁻ ლითონში რჩება</text>');
-  g('<g fill="#B5441C" opacity=".9"><circle cx="150" cy="166" r="6"/><circle cx="185" cy="164" r="5"/></g>');
- }else{
-  g('<rect x="226" y="8" width="88" height="26" rx="6" fill="#131210" stroke="#E2693A"/><text x="270" y="25" text-anchor="middle" font-size="11" fill="#E2693A">SmartShield</text><path class="flow" d="M300 34V160" stroke="#D8B45A" stroke-width="2" fill="none"/><circle r="5" fill="#D8B45A"><animateMotion dur="2s" repeatCount="indefinite" path="M300 34V160"/></circle><circle r="5" fill="#D8B45A"><animateMotion dur="2s" begin="1s" repeatCount="indefinite" path="M300 34V160"/></circle>');
-  for(let x=18;x<310;x+=28)g('<circle class="pulse" cx="'+x+'" cy="160" r="5" fill="#D8B45A" style="animation-delay:'+(x%5)*.2+'s"/>');
-  g('<text x="8" y="150" fill="#D8B45A" font-size="10">e⁻ ფენა ზედაპირზე</text><rect class="shield" x="2" y="152" width="316" height="146" rx="8" fill="none" stroke="#EDE8DD" stroke-width="3"/>');
-  [70,150].forEach((x,k)=>g('<g class="cout" style="--d:'+k*2+'s"><circle cx="'+x+'" cy="40" r="14" fill="#7FA3BF"/><text x="'+x+'" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#131210">Cl⁻</text></g>'));
-  [[100,0],[215,2.5]].forEach(([x,d])=>{g('<g class="o2" style="--d:'+d+'s"><circle cx="'+(x-8)+'" cy="30" r="9" fill="#C9C2B4"/><circle cx="'+(x+8)+'" cy="30" r="9" fill="#C9C2B4"/><text x="'+x+'" y="52" text-anchor="middle" font-size="10" fill="#C9C2B4">O₂</text></g>');g('<text class="oh" style="--d:'+d+'s" x="'+(x-14)+'" y="146" fill="#EDE8DD" font-size="14" font-weight="700">OH⁻</text>')});
- }}
-panel('pOff',false);panel('pOn',true);
-['წითელი ხიდი, ქუთაისი','ხიდი, ქუთაისი'].forEach((cap,n)=>{const k='ssimg'+n,d=document.createElement('div');d.className='panel p-3';
- d.innerHTML='<label class="block cursor-pointer relative overflow-hidden rounded-xl b-surf" style="aspect-ratio:4/3"><img class="w-full h-full object-cover hidden" alt="'+cap+'"><span class="absolute inset-0 flex flex-col items-center justify-center t-mut text-sm text-center px-4"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mb-2"><rect x="3" y="3" width="18" height="18" rx="1"/><circle cx="9" cy="9" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>დააჭირეთ და აირჩიეთ ფოტო</span><input type="file" accept="image/*" class="hidden"></label><p contenteditable="true" class="mt-2 text-sm t-soft outline-none">'+cap+'</p><button class="text-xs t-mut mt-1">ფოტოს წაშლა</button>';
- $('ph').appendChild(d);const im=d.querySelector('img'),ph=d.querySelector('label span'),inp=d.querySelector('input');
- const show=u=>{im.src=u;im.classList.remove('hidden');ph.classList.add('hidden')};
- try{const v=localStorage.getItem(k);if(v)show(v)}catch(e){}
- inp.onchange=()=>{const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const t=new Image();t.onload=()=>{const sc=Math.min(1,1100/t.width),c=document.createElement('canvas');c.width=t.width*sc;c.height=t.height*sc;c.getContext('2d').drawImage(t,0,0,c.width,c.height);const u=c.toDataURL('image/jpeg',.8);show(u);try{localStorage.setItem(k,u)}catch(e){}};t.src=r.result};r.readAsDataURL(f)};
- d.querySelector('button').onclick=()=>{im.classList.add('hidden');ph.classList.remove('hidden');inp.value='';try{localStorage.removeItem(k)}catch(e){}}});
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');x.target.querySelectorAll('[data-c]').forEach(c=>{const n=+c.dataset.c;let k=0;const iv=setInterval(()=>{k+=Math.ceil(n/25);if(k>=n){k=n;clearInterval(iv)}c.textContent=k},40)})}}),{threshold:.1});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-function setCP(on){document.body.dataset.cp=on?'on':'off';
- document.querySelectorAll('.tgb').forEach(b=>b.textContent=on?'დაცვის გამორთვა':'დაცვის ჩართვა');
- document.querySelectorAll('.cap').forEach(c=>{c.textContent=on?'დაცვა ჩართულია: არმატურა კათოდურად პოლარიზებულია, ჟანგი არ წარმოიქმნება.':'დაცვა გამორთულია: ქლორიდები ფოლადს აღწევს და ჟანგი ვრცელდება.';c.className='cap mono text-sm '+(on?'t-ink':'t-acc')});
- $('navst').innerHTML='<span class="inline-block w-2 h-2 rounded-full mr-1 pulse '+(on?'b-ink':'b-acc')+'"></span>'+(on?'იცავს':'დაუცველია');
- $('navst').className=on?'t-ink':'t-acc';}
-document.querySelectorAll('.tgb').forEach(b=>b.onclick=()=>setCP(document.body.dataset.cp!=='on'));setCP(true);
-let st=0;setInterval(()=>{document.querySelectorAll('.step').forEach((x,k)=>x.classList.toggle('on',k===st));st=(st+1)%4},1800);
-function f(Tc){return Math.exp((40000/8.314)*(1/298.15-1/(Tc+273.15)))}
-function cd(Tc,H){return Math.min(50,Math.max(10,15*f(Tc)*(0.6+0.8*(H-30)/70)))}
-function draw(){const T=+$('t').value,H=+$('h').value;$('tv').textContent=T;$('hv').textContent=H;
- let p=[];for(let t=0;t<=50;t+=2)p.push((20+t*5.4)+','+(110-cd(t,H)*1.8));
- $('curve').setAttribute('points',p.join(' '));$('dot').setAttribute('cx',20+T*5.4);$('dot').setAttribute('cy',110-cd(T,H)*1.8)}
-['t','h'].forEach(id=>$(id).addEventListener('input',draw));draw();
-setInterval(()=>{const T=+$('t').value,H=+$('h').value,tg=cd(T,H),n=(Math.random()-.5)*.3;
- cur.i+=(tg+n-cur.i)*.2;const te=-(0.80+0.0035*tg);cur.e+=(te-cur.e)*.2;
- $('i').textContent=cur.i.toFixed(1);$('e').textContent=cur.e.toFixed(3);
- $('mk').style.left=Math.min(98,Math.max(0,((-cur.e-0.6)/0.7)*100))+'%';
- const ok=cur.e>-1.1&&cur.i<=50.5;$('s').textContent=ok?'უსაფრთხო საზღვრებშია':'ზღვარია მიღწეული – იზღუდება';
- $('s').className='text-lg mt-2 '+(ok?'t-ink':'t-acc');},100);
-</script></body></html>
